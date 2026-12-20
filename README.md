@@ -1,5 +1,7 @@
 # runx
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-runxhq-runx-plugin-49f3cc3a/badge.svg)](https://www.tensorblock.co/mcp/servers/github-runxhq-runx-plugin-49f3cc3a)
+
 ![runx wordmark](assets/wordmark.svg)
 
 Search the public Runx skill catalog and inspect a skill's source and requirements from your agent client. This plugin connects to Runx's **hosted discovery MCP** at `https://api.runx.ai/mcp`. The hosted tools are `search_skills` and `get_skill`; both are read-only. Running a skill is a separate, local Runx operation with its own authority, approvals and receipt.
